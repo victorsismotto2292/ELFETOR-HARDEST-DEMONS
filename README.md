@@ -19,5 +19,4 @@ Este projeto está configurado para deploy automático no Vercel.
 #
 ## Últimas alterações
 
-1. (18/11/2026) -> Stalemate foi movida da posição #84 para #86, acima de Magma Bound e abaixo de Backrooms
-2. (18/11/2026) -> 1929 foi adicionada na posição #83, acima de Explorers e abaixo de One North
+1. (12/02/2026) - Rampage foi adicionada na posição #61, acima de Arcane e abaixo de Night Terrors
