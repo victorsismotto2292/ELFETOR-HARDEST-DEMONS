@@ -6927,97 +6927,6 @@
     ]
   },
   {
-    "lvl_name": "Bichromatic",
-    "lvl_creator": "gmdmann",
-    "video_url": "https://youtu.be/c79ERYvDXYU?si=78R8MdRYrGbj4cQM",
-    "diff_rank": "Insane Demon",
-    "diff_scale": "16",
-    "pos_aredl": 0,
-    "pos_history": [
-      {
-        "log1": "09/01/26 - Added to the MAIN List at position 60, below Quantum Force and above Pyromaniac"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - Thanatophobia was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - PPPPPPPPPPPPPPPPIXEL was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "10/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "15/01/26 - Linear Lane was added above (-1)"
-      },
-      {
-        "log1": "15/01/26 - Galactus was added above (-1)"
-      },
-      {
-        "log1": "17/01/26 - Moved to position 56 (+6), below YMTHLYFYMBIKWHRLYF and above Valhalla"
-      },
-      {
-        "log1": "17/01/26 - Moved to position 57 (-1), below Valhalla and above Hysteria"
-      },
-      {
-        "log1": "18/01/26 - Lit Fuse was moved above (-1)"
-      },
-      {
-        "log1": "27/01/26 - Frizzantino Vibes was added above (-1)"
-      },
-      {
-        "log1": "08/02/26 - Sweater Weather was added above (-1)"
-      },
-      {
-        "log1": "15/02/26 - MikuMikuMikuMiku was added above (-1)"
-      },
-      {
-        "log1": "06/04/26 - Bunny Demon was added above (-1)"
-      },
-      {
-        "log1": "18/04/26 - Firewall was added above (-1)"
-      },
-      {
-        "log1": "16/05/26 - Black Blizzard was added above (-1)"
-      },
-      {
-        "log1": "31/05/26 - Lost Love was added above (-1)"
-      },
-      {
-        "log1": "14/06/26 - Aftermath was added above (-1)"
-      },
-      {
-        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
-      },
-      {
-        "log1": "10/07/26 - Cursed Nightmare was added above (-1)"
-      },
-      {
-        "log1": "31/07/26 - The Yandere was added above (-1)"
-      },
-      {
-        "log1": "21/08/26 - rauchkammer was added above (-1)"
-      },
-      {
-        "log1": "04/09/26 - Automation Test Level was added above (-1)"
-      },
-      {
-        "log1": "05/09/26 - Abandoned Kingdom was added above (-1)"
-      },
-      {
-        "log1": "02/11/26 - Crowd Control was added above (-1)"
-      },
-      {
-        "log1": "02/12/26 - Rampage was added above (-1)"
-      }
-    ]
-  },
-  {
     "video_url": "https://youtu.be/VxJlDgbvSD4?si=X7KRI_TF5rllCDKf",
     "lvl_name": "Hysteria",
     "lvl_creator": "Monogalaxy2",
@@ -7255,6 +7164,9 @@
       },
       {
         "log1": "02/12/26 - Rampage was added above (-1)"
+      },
+      {
+        "log1": "03/12/26 - Bichromatic was moved below (+1)"
       }
     ]
   },
@@ -7493,6 +7405,103 @@
       },
       {
         "log1": "02/12/26 - Rampage was added above (-1)"
+      },
+      {
+        "log1": "03/12/26 - Bichromatic was moved below (+1)"
+      }
+    ]
+  },
+  {
+    "lvl_name": "Bichromatic",
+    "lvl_creator": "gmdmann",
+    "video_url": "https://youtu.be/c79ERYvDXYU?si=78R8MdRYrGbj4cQM",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "16",
+    "pos_aredl": 0,
+    "pos_history": [
+      {
+        "log1": "09/01/26 - Added to the MAIN List at position 60, below Quantum Force and above Pyromaniac"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - Thanatophobia was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - PPPPPPPPPPPPPPPPIXEL was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "10/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "15/01/26 - Linear Lane was added above (-1)"
+      },
+      {
+        "log1": "15/01/26 - Galactus was added above (-1)"
+      },
+      {
+        "log1": "17/01/26 - Moved to position 56 (+6), below YMTHLYFYMBIKWHRLYF and above Valhalla"
+      },
+      {
+        "log1": "17/01/26 - Moved to position 57 (-1), below Valhalla and above Hysteria"
+      },
+      {
+        "log1": "18/01/26 - Lit Fuse was moved above (-1)"
+      },
+      {
+        "log1": "27/01/26 - Frizzantino Vibes was added above (-1)"
+      },
+      {
+        "log1": "08/02/26 - Sweater Weather was added above (-1)"
+      },
+      {
+        "log1": "15/02/26 - MikuMikuMikuMiku was added above (-1)"
+      },
+      {
+        "log1": "06/04/26 - Bunny Demon was added above (-1)"
+      },
+      {
+        "log1": "18/04/26 - Firewall was added above (-1)"
+      },
+      {
+        "log1": "16/05/26 - Black Blizzard was added above (-1)"
+      },
+      {
+        "log1": "31/05/26 - Lost Love was added above (-1)"
+      },
+      {
+        "log1": "14/06/26 - Aftermath was added above (-1)"
+      },
+      {
+        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
+      },
+      {
+        "log1": "10/07/26 - Cursed Nightmare was added above (-1)"
+      },
+      {
+        "log1": "31/07/26 - The Yandere was added above (-1)"
+      },
+      {
+        "log1": "21/08/26 - rauchkammer was added above (-1)"
+      },
+      {
+        "log1": "04/09/26 - Automation Test Level was added above (-1)"
+      },
+      {
+        "log1": "05/09/26 - Abandoned Kingdom was added above (-1)"
+      },
+      {
+        "log1": "02/11/26 - Crowd Control was added above (-1)"
+      },
+      {
+        "log1": "02/12/26 - Rampage was added above (-1)"
+      },
+      {
+        "log1": "03/12/26 - Moved to position 75 (-2), below Dust storm"
       }
     ]
   }
