@@ -528,22 +528,6 @@
     ]
   },
   {
-    "video_url": "https://youtu.be/2CZM4Oi_hdA?si=vKItNjyz6DLVk2PV",
-    "lvl_name": "Future Funk",
-    "lvl_creator": "JonathanGD",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "13",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
     "video_url": "https://youtu.be/6-AEgkS9_sY?si=wtG__HA4Y1XuVPmz",
     "lvl_name": "Fairydust",
     "lvl_creator": "MkComic",
@@ -566,6 +550,22 @@
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "14",
+    "pos_history": [
+      {
+        "log1": "08/01/26 - foguito was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      }
+    ]
+  },
+  {
+    "video_url": "https://youtu.be/2CZM4Oi_hdA?si=vKItNjyz6DLVk2PV",
+    "lvl_name": "Future Funk",
+    "lvl_creator": "JonathanGD",
+    "pos_aredl": "",
+    "diff_rank": "Hard Demon",
+    "diff_scale": "13",
     "pos_history": [
       {
         "log1": "08/01/26 - foguito was added above (-1)"
