@@ -1,5 +1,13 @@
 [
   {
+    "video_url": "https://youtu.be/2c3q3whWov4?si=UiqXTprueVSgwVRg",
+    "lvl_name": "Dust storm",
+    "lvl_creator": "sam005",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17"
+  },
+  {
     "lvl_name": "Bichromatic",
     "lvl_creator": "gmdmann",
     "video_url": "https://youtu.be/c79ERYvDXYU?si=78R8MdRYrGbj4cQM",
@@ -966,22 +974,6 @@
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "10",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://youtu.be/Bpc7l7ovqgU?si=4B9aC122XwJSXN_A",
-    "lvl_name": "Inception",
-    "lvl_creator": "Darwin",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "11",
     "pos_history": [
       {
         "log1": "08/01/26 - foguito was added above (-1)"
