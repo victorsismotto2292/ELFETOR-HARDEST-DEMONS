@@ -1,5 +1,13 @@
 [
   {
+    "video_url": "https://youtu.be/VxJlDgbvSD4?si=X7KRI_TF5rllCDKf",
+    "lvl_name": "Hysteria",
+    "lvl_creator": "Monogalaxy2",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17"
+  },
+  {
     "video_url": "https://youtu.be/2c3q3whWov4?si=UiqXTprueVSgwVRg",
     "lvl_name": "Dust storm",
     "lvl_creator": "sam005",
@@ -958,22 +966,6 @@
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "11",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://youtu.be/OMuY9eY3srU?si=g2L0u-YXBlPCvw_u",
-    "lvl_name": "DAK",
-    "lvl_creator": "MazZedy",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "10",
     "pos_history": [
       {
         "log1": "08/01/26 - foguito was added above (-1)"
