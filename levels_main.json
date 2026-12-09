@@ -2476,6 +2476,19 @@
     ]
   },
   {
+    "lvl_name": "Duelo Maestro",
+    "lvl_creator": "Nacho21",
+    "video_url": "https://youtu.be/VBR1mOcvU8M?si=CcoLy9Zd1ZD0xOP9",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "20",
+    "pos_aredl": 0,
+    "pos_history": [
+      {
+        "log1": "09/12/26 - Added to the list at position 41, below Zaphes Back Yard and above Sheol Death"
+      }
+    ]
+  },
+  {
     "video_url": "https://youtu.be/tHdizajhby4?si=YnWGScsiDu-0L4Le",
     "lvl_name": "Sheol Death",
     "lvl_creator": "TwisterDude161",
@@ -2590,6 +2603,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -2612,6 +2628,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -2694,6 +2713,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -2833,97 +2855,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=k2TG4pxht8g",
-    "lvl_name": "(Deathlink) - Supersonic",
-    "lvl_creator": "ZenticAlpha",
-    "pos_aredl": "",
-    "diff_rank": "Insane Demon",
-    "diff_scale": "16",
-    "pos_history": [
-      {
-        "log1": "31/10/25 - Added to the list at position 26"
       },
       {
-        "log1": "01/11/25 - The Lost Existence was added above (-1)"
-      },
-      {
-        "log1": "01/11/25 - Dysphoria was added above (-1)"
-      },
-      {
-        "log1": "02/11/25 - Allegiance was added above (-1)"
-      },
-      {
-        "log1": "24/11/25 - Cytokinesis was added above (-1)"
-      },
-      {
-        "log1": "03/01/26 - Thanatophobia was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - Thanatophobia was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - PPPPPPPPPPPPPPPPIXEL was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "10/01/26 - teste was added above (-1)"
-      },
-      {
-        "log1": "15/01/26 - Linear Lane was added above (-1)"
-      },
-      {
-        "log1": "15/01/26 - Galactus was added above (-1)"
-      },
-      {
-        "log1": "27/01/26 - Frizzantino Vibes was added above (-1)"
-      },
-      {
-        "log1": "08/02/26 - Sweater Weather was added above (-1)"
-      },
-      {
-        "log1": "06/04/26 - Bunny Demon was added above (-1)"
-      },
-      {
-        "log1": "16/05/26 - Black Blizzard was added above (-1)"
-      },
-      {
-        "log1": "31/05/26 - Lost Love was added above (-1)"
-      },
-      {
-        "log1": "14/06/26 - Aftermath was added above (-1)"
-      },
-      {
-        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
-      },
-      {
-        "log1": "31/07/26 - The Yandere was added above (-1)"
-      },
-      {
-        "log1": "21/08/26 - rauchkammer was added above (-1)"
-      },
-      {
-        "log1": "04/09/26 - Automation Test Level was added above (-1)"
-      },
-      {
-        "log1": "05/09/26 - Abandoned Kingdom was added above (-1)"
-      },
-      {
-        "log1": "02/11/26 - Crowd Control was added above (-1)"
-      },
-      {
-        "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3084,6 +3018,109 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - (Deathlink) - Supersonic was moved below (+1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
+      }
+    ]
+  },
+  {
+    "video_url": "https://www.youtube.com/watch?v=k2TG4pxht8g",
+    "lvl_name": "(Deathlink) - Supersonic",
+    "lvl_creator": "ZenticAlpha",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "16",
+    "pos_history": [
+      {
+        "log1": "31/10/25 - Added to the list at position 26"
+      },
+      {
+        "log1": "01/11/25 - The Lost Existence was added above (-1)"
+      },
+      {
+        "log1": "01/11/25 - Dysphoria was added above (-1)"
+      },
+      {
+        "log1": "02/11/25 - Allegiance was added above (-1)"
+      },
+      {
+        "log1": "24/11/25 - Cytokinesis was added above (-1)"
+      },
+      {
+        "log1": "03/01/26 - Thanatophobia was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - Thanatophobia was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - PPPPPPPPPPPPPPPPIXEL was added above (-1)"
+      },
+      {
+        "log1": "09/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "10/01/26 - teste was added above (-1)"
+      },
+      {
+        "log1": "15/01/26 - Linear Lane was added above (-1)"
+      },
+      {
+        "log1": "15/01/26 - Galactus was added above (-1)"
+      },
+      {
+        "log1": "27/01/26 - Frizzantino Vibes was added above (-1)"
+      },
+      {
+        "log1": "08/02/26 - Sweater Weather was added above (-1)"
+      },
+      {
+        "log1": "06/04/26 - Bunny Demon was added above (-1)"
+      },
+      {
+        "log1": "16/05/26 - Black Blizzard was added above (-1)"
+      },
+      {
+        "log1": "31/05/26 - Lost Love was added above (-1)"
+      },
+      {
+        "log1": "14/06/26 - Aftermath was added above (-1)"
+      },
+      {
+        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
+      },
+      {
+        "log1": "31/07/26 - The Yandere was added above (-1)"
+      },
+      {
+        "log1": "21/08/26 - rauchkammer was added above (-1)"
+      },
+      {
+        "log1": "04/09/26 - Automation Test Level was added above (-1)"
+      },
+      {
+        "log1": "05/09/26 - Abandoned Kingdom was added above (-1)"
+      },
+      {
+        "log1": "02/11/26 - Crowd Control was added above (-1)"
+      },
+      {
+        "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Moved to position 46 (-1), below CMYK and above Mind Crusher"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3226,6 +3263,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3392,6 +3432,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3519,6 +3562,9 @@
       },
       {
         "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3532,6 +3578,9 @@
     "pos_history": [
       {
         "log1": "07/12/26 - Added to the list at position 50, below Ulon and above Light Years"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3620,6 +3669,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3702,6 +3754,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -3838,6 +3893,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4007,6 +4065,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4170,6 +4231,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4189,6 +4253,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4340,6 +4407,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4536,6 +4606,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4750,6 +4823,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4877,6 +4953,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -4929,6 +5008,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5065,6 +5147,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5291,6 +5376,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5313,6 +5401,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5557,6 +5648,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5669,6 +5763,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5727,6 +5824,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -5974,6 +6074,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -6230,6 +6333,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -6489,6 +6595,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -6700,6 +6809,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -6926,6 +7038,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -6945,6 +7060,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
+      },
+      {
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   },
@@ -7102,52 +7220,9 @@
       },
       {
         "log1": "07/12/26 - CraZy III was added above (-1)"
-      }
-    ]
-  },
-  {
-    "lvl_name": "Cursed Nightmare",
-    "lvl_creator": "Ghotstav",
-    "video_url": "https://youtu.be/STOdVdeZ088?si=jhDGQ-CXaMzDfJ8n",
-    "diff_rank": "Insane Demon",
-    "diff_scale": "17",
-    "pos_aredl": 0,
-    "pos_history": [
-      {
-        "log1": "10/07/26 - Added to the list at position 65, below goodnight and above YMTHLYFYMBIKWHRLYF"
       },
       {
-        "log1": "31/07/26 - The Yandere was added above (-1)"
-      },
-      {
-        "log1": "21/08/26 - rauchkammer was added above (-1)"
-      },
-      {
-        "log1": "04/09/26 - Automation Test Level was added above (-1)"
-      },
-      {
-        "log1": "05/09/26 - Abandoned Kingdom was added above (-1)"
-      },
-      {
-        "log1": "17/10/26 - Moved to position 69 (-1), below YMTHLYFYMBIKWHRLYF and above Valhalla"
-      },
-      {
-        "log1": "02/11/26 - Crowd Control was added above (-1)"
-      },
-      {
-        "log1": "02/12/26 - Rampage was added above (-1)"
-      },
-      {
-        "log1": "03/12/26 - Clubstep Reborn was added above (-1)"
-      },
-      {
-        "log1": "04/12/26 - Sonic Wave Universe was added above (-1)"
-      },
-      {
-        "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
-      },
-      {
-        "log1": "07/12/26 - CraZy III was added above (-1)"
+        "log1": "09/12/26 - Duelo Maestro was added above (-1)"
       }
     ]
   }

@@ -1,5 +1,13 @@
 [
   {
+    "lvl_name": "Cursed Nightmare",
+    "lvl_creator": "Ghotstav",
+    "video_url": "https://youtu.be/STOdVdeZ088?si=jhDGQ-CXaMzDfJ8n",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17",
+    "pos_aredl": 0
+  },
+  {
     "video_url": "https://www.youtube.com/watch?v=PxID-eKpTIA",
     "lvl_name": "Valhalla",
     "lvl_creator": "Annon",
@@ -931,22 +939,6 @@
     "video_url": "https://youtu.be/m0m0JZnGPTQ?si=lkeI2KT7vKWwBe5g",
     "lvl_name": "Nine Circles",
     "lvl_creator": "Zobros",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "11",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=olIIIpYHUO8",
-    "lvl_name": "Jawbreaker",
-    "lvl_creator": "ZenticAlpha",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "11",
