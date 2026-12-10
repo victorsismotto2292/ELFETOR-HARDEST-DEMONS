@@ -16,6 +16,14 @@
     "diff_scale": "17"
   },
   {
+    "lvl_name": "Sleepless",
+    "lvl_creator": "ChaSe",
+    "video_url": "https://youtu.be/jFOCJEV_tdM?si=xn4NdsWe5S05Xp9e",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "16",
+    "pos_aredl": 0
+  },
+  {
     "video_url": "https://youtu.be/VxJlDgbvSD4?si=X7KRI_TF5rllCDKf",
     "lvl_name": "Hysteria",
     "lvl_creator": "Monogalaxy2",
@@ -926,22 +934,6 @@
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://youtu.be/m0m0JZnGPTQ?si=lkeI2KT7vKWwBe5g",
-    "lvl_name": "Nine Circles",
-    "lvl_creator": "Zobros",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "11",
     "pos_history": [
       {
         "log1": "08/01/26 - foguito was added above (-1)"
