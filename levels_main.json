@@ -1966,55 +1966,6 @@
     ]
   },
   {
-    "lvl_name": "Frizzantino Vibes",
-    "lvl_creator": "Usermatt18",
-    "video_url": "https://youtu.be/Lm7KHXsnTbA?si=hpze-MQ8SUCSk54l",
-    "diff_rank": "Insane Demon",
-    "diff_scale": "20",
-    "pos_aredl": 20,
-    "pos_history": [
-      {
-        "log1": "27/01/26 - Added to the list at position 24, below Encroaching Dark and above Linear Lane"
-      },
-      {
-        "log1": "08/02/26 - Sweater Weather was added above (-1)"
-      },
-      {
-        "log1": "06/04/26 - Bunny Demon was added above (-1)"
-      },
-      {
-        "log1": "16/05/26 - Black Blizzard was added above (-1)"
-      },
-      {
-        "log1": "31/05/26 - Lost Love was added above (-1)"
-      },
-      {
-        "log1": "14/06/26 - Aftermath was added above (-1)"
-      },
-      {
-        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
-      },
-      {
-        "log1": "31/07/26 - The Yandere was added above (-1)"
-      },
-      {
-        "log1": "21/08/26 - rauchkammer was added above (-1)"
-      },
-      {
-        "log1": "04/09/26 - Automation Test Level was added above (-1)"
-      },
-      {
-        "log1": "02/11/26 - Crowd Control was added above (-1)"
-      },
-      {
-        "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
-      },
-      {
-        "log1": "10/12/26 - Meow was added above (-1)"
-      }
-    ]
-  },
-  {
     "lvl_name": "Linear Lane",
     "lvl_creator": "UniverseDevon",
     "video_url": "https://youtu.be/UDZCg4psqaI?si=k_y-zM5VzjqyNtZB",
@@ -2063,6 +2014,61 @@
       },
       {
         "log1": "10/12/26 - Meow was added above (-1)"
+      },
+      {
+        "log1": "10/12/26 - Frizzantino Vibes was moved below (+1)"
+      }
+    ]
+  },
+  {
+    "lvl_name": "Frizzantino Vibes",
+    "lvl_creator": "Usermatt18",
+    "video_url": "https://youtu.be/Lm7KHXsnTbA?si=hpze-MQ8SUCSk54l",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "20",
+    "pos_aredl": 20,
+    "pos_history": [
+      {
+        "log1": "27/01/26 - Added to the list at position 24, below Encroaching Dark and above Linear Lane"
+      },
+      {
+        "log1": "08/02/26 - Sweater Weather was added above (-1)"
+      },
+      {
+        "log1": "06/04/26 - Bunny Demon was added above (-1)"
+      },
+      {
+        "log1": "16/05/26 - Black Blizzard was added above (-1)"
+      },
+      {
+        "log1": "31/05/26 - Lost Love was added above (-1)"
+      },
+      {
+        "log1": "14/06/26 - Aftermath was added above (-1)"
+      },
+      {
+        "log1": "02/07/26 - Balengu Vortex was added above (-1)"
+      },
+      {
+        "log1": "31/07/26 - The Yandere was added above (-1)"
+      },
+      {
+        "log1": "21/08/26 - rauchkammer was added above (-1)"
+      },
+      {
+        "log1": "04/09/26 - Automation Test Level was added above (-1)"
+      },
+      {
+        "log1": "02/11/26 - Crowd Control was added above (-1)"
+      },
+      {
+        "log1": "05/12/26 - TROLLMACHINE was added above (-1)"
+      },
+      {
+        "log1": "10/12/26 - Meow was added above (-1)"
+      },
+      {
+        "log1": "10/12/26 - Moved to position 36 (-1), below Linear Lane and above Thanatophobia"
       }
     ]
   },
