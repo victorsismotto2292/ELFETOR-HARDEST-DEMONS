@@ -1,5 +1,13 @@
 [
   {
+    "lvl_name": "Sonic Wave Universe",
+    "lvl_creator": "HuyChoiGeoDat",
+    "video_url": "https://www.youtube.com/watch?v=H6-OUpzS2IY",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "16",
+    "pos_aredl": 0
+  },
+  {
     "video_url": "https://youtu.be/kc8twQLKNUY?si=pspTimg2aU12RRYO",
     "lvl_name": "YMTHLYFYMBIKWHRLYF",
     "lvl_creator": "augi",
@@ -907,22 +915,6 @@
     "video_url": "https://www.youtube.com/watch?v=8EbIq2lslAw",
     "lvl_name": "Quasar",
     "lvl_creator": "Allan",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=rOZtLw8TykI",
-    "lvl_name": "Cataclysmic Drive",
-    "lvl_creator": "TheRealArtee",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
