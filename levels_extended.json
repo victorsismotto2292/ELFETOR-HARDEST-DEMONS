@@ -1,5 +1,21 @@
 [
   {
+    "video_url": "https://www.youtube.com/watch?v=6k4p6pLrjbc",
+    "lvl_name": "Lit Fuse",
+    "lvl_creator": "Krmal",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17"
+  },
+  {
+    "video_url": "https://youtu.be/g2-yQ3CSahE?si=KSWwBJDLGHWne8xC",
+    "lvl_name": "goodnight",
+    "lvl_creator": "Unnn",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17"
+  },
+  {
     "lvl_name": "Sonic Wave Universe",
     "lvl_creator": "HuyChoiGeoDat",
     "video_url": "https://www.youtube.com/watch?v=H6-OUpzS2IY",
@@ -875,38 +891,6 @@
     "video_url": "https://youtu.be/fyhL2SCD1fE?si=vq0eoUXDbzpQuDc8",
     "lvl_name": "Zephyrs Madness",
     "lvl_creator": "Zephyr",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=s_My4_zYQYA",
-    "lvl_name": "Electrodynamix II",
-    "lvl_creator": "iv4n24",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://youtu.be/t0X1Ds-E7b8?si=Sr25xLxubtsiTuyv",
-    "lvl_name": "TOE III",
-    "lvl_creator": "Manix648",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
