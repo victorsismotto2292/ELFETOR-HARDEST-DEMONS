@@ -1,5 +1,13 @@
 [
   {
+    "video_url": "https://www.youtube.com/watch?v=jOCCMIw0tpo",
+    "lvl_name": "Heritage",
+    "lvl_creator": "Karma8",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17"
+  },
+  {
     "video_url": "https://www.youtube.com/watch?v=6k4p6pLrjbc",
     "lvl_name": "Lit Fuse",
     "lvl_creator": "Krmal",
@@ -875,22 +883,6 @@
     "video_url": "https://www.youtube.com/watch?v=N94yhgolU2M",
     "lvl_name": "In Rainbows",
     "lvl_creator": "Lfritz",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://youtu.be/fyhL2SCD1fE?si=vq0eoUXDbzpQuDc8",
-    "lvl_name": "Zephyrs Madness",
-    "lvl_creator": "Zephyr",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
