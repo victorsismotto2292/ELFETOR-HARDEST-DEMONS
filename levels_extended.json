@@ -1,5 +1,13 @@
 [
   {
+    "video_url": "https://youtu.be/safTqSqxp30?si=Qg1Ou55Wlh78vEg2",
+    "lvl_name": "CHROMA",
+    "lvl_creator": "Renn241",
+    "pos_aredl": "",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "16"
+  },
+  {
     "video_url": "https://www.youtube.com/watch?v=jOCCMIw0tpo",
     "lvl_name": "Heritage",
     "lvl_creator": "Karma8",
@@ -867,22 +875,6 @@
     "video_url": "https://www.youtube.com/watch?v=cyq3rbZNXU4",
     "lvl_name": "EUOUAE",
     "lvl_creator": "Vadi",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=N94yhgolU2M",
-    "lvl_name": "In Rainbows",
-    "lvl_creator": "Lfritz",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
