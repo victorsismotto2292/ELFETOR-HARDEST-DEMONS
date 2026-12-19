@@ -1,5 +1,13 @@
 [
   {
+    "lvl_name": "Firewall",
+    "lvl_creator": "Hinds",
+    "video_url": "https://youtu.be/vvSPDqFBbZo?si=_n5Nt8-rFsFruYKf",
+    "diff_rank": "Insane Demon",
+    "diff_scale": "17",
+    "pos_aredl": 0
+  },
+  {
     "video_url": "https://youtu.be/8Pq1gXQKGPo?si=JDwlB6cUaTzL0CPq",
     "lvl_name": "Acrise",
     "lvl_creator": "ZWK",
@@ -851,22 +859,6 @@
     "video_url": "https://www.youtube.com/watch?v=I6eYtgs9YIU",
     "lvl_name": "Thermodynamix",
     "lvl_creator": "Flash",
-    "pos_aredl": "",
-    "diff_rank": "Hard Demon",
-    "diff_scale": "12",
-    "pos_history": [
-      {
-        "log1": "08/01/26 - foguito was added above (-1)"
-      },
-      {
-        "log1": "09/01/26 - teste was added above (-1)"
-      }
-    ]
-  },
-  {
-    "video_url": "https://www.youtube.com/watch?v=8HLgCqz-3_o",
-    "lvl_name": "Solar Wind",
-    "lvl_creator": "IwillowI",
     "pos_aredl": "",
     "diff_rank": "Hard Demon",
     "diff_scale": "12",
